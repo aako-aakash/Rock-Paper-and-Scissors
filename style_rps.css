@@ -1,0 +1,91 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing:border-box;
+    text-align: center;
+}
+
+html,body{
+    height:100%;
+    width:100%;
+}
+
+h1{
+    background-color: #27187E;
+    color: #F1F2F6;
+    height: 5rem;
+    line-height: 5rem;
+
+}
+
+.choice{
+    height: 175px;
+    width: 175px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover{
+    cursor: pointer;
+    /* opacity: 0.8; */
+    background-color: #001c55; 
+}
+
+img{
+    height: 165px;
+    width: 165px;
+    object-fit: cover;
+    border-radius: 50%;
+
+}
+
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    font-size: 2rem;
+    gap: 5rem;
+}
+
+#user-score, #computer-score{
+    font-size: 5rem;
+}
+
+
+.msg-container{
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#msg{
+    background-color: #758BFD;
+    color: #0a2472;
+    font-size: 2rem;
+    display: inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+
+#reset-btn{
+    background-color: #27187E;
+    color: #AEB8FE;
+    font-size: 1rem;
+    padding: 0.8rem;
+    margin-top: 1rem;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+
+}
